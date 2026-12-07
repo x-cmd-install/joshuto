@@ -1,34 +1,3 @@
-- repo: homebrew
-  srcname: joshuto
-  visiblename: joshuto
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Ranger-like terminal file manager written in Rust
-- repo: terra_39
-  srcname: rust-joshuto
-  binname: rust-joshuto-debugsource
-  visiblename: rust-joshuto-debugsource
-  version: 0.9.7
-  origversion: 0.9.7-1.fc39
-  status: outdated
-  summary: Debug sources for package rust-joshuto
-  licenses:
-    - LGPL-3.0
-  categories:
-    - Development/Debug
-- repo: terra_39
-  srcname: rust-joshuto
-  binname: rust-joshuto-debugsource
-  visiblename: rust-joshuto-debugsource
-  version: 0.9.7
-  origversion: 0.9.7-1.fc39
-  status: outdated
-  summary: Debug sources for package rust-joshuto
-  licenses:
-    - LGPL-3.0
-  categories:
-    - Development/Debug
 - repo: altsisyphus
   srcname: joshuto
   binnames:
@@ -106,6 +75,13 @@
   version: 0.9.9
   origversion: null
   status: newest
+  summary: Ranger-like terminal file manager written in Rust
+- repo: homebrew
+  srcname: joshuto
+  visiblename: joshuto
+  version: HEAD
+  origversion: null
+  status: rolling
   summary: Ranger-like terminal file manager written in Rust
 - repo: macports
   srcname: sysutils/joshuto
@@ -185,6 +161,30 @@
     - xrelkd@github
   licenses:
     - LGPL-3.0-only
+- repo: terra_41
+  srcname: rust-joshuto
+  binname: joshuto-debuginfo
+  visiblename: joshuto-debuginfo
+  version: 0.9.9
+  origversion: 0.9.9-1.fc41
+  status: newest
+  summary: Debug information for package joshuto
+  licenses:
+    - LGPL-3.0
+  categories:
+    - Development/Debug
+- repo: nix_stable_26_11
+  srcname: joshuto
+  visiblename: joshuto
+  version: 0.9.9
+  origversion: null
+  status: newest
+  summary: Ranger-like terminal file manager written in Rust
+  maintainers:
+    - git@thym.at
+    - xrelkd@github
+  licenses:
+    - LGPL-3.0-only
 - repo: nix_unstable
   srcname: joshuto
   visiblename: joshuto
@@ -233,54 +233,6 @@
     - LGPLv3
   categories:
     - File tools
-- repo: terra_39
-  srcname: rust-joshuto
-  binname: joshuto
-  visiblename: joshuto
-  version: 0.9.7
-  origversion: 0.9.7-1.fc39
-  status: outdated
-  summary: Terminal file manager inspired by ranger
-  licenses:
-    - LGPL-3.0
-  categories:
-    - Unspecified
-- repo: terra_39
-  srcname: rust-joshuto
-  binname: joshuto
-  visiblename: joshuto
-  version: 0.9.7
-  origversion: 0.9.7-1.fc39
-  status: outdated
-  summary: Terminal file manager inspired by ranger
-  licenses:
-    - LGPL-3.0
-  categories:
-    - Unspecified
-- repo: terra_39
-  srcname: rust-joshuto
-  binname: joshuto-debuginfo
-  visiblename: joshuto-debuginfo
-  version: 0.9.7
-  origversion: 0.9.7-1.fc39
-  status: outdated
-  summary: Debug information for package joshuto
-  licenses:
-    - LGPL-3.0
-  categories:
-    - Development/Debug
-- repo: terra_39
-  srcname: rust-joshuto
-  binname: joshuto-debuginfo
-  visiblename: joshuto-debuginfo
-  version: 0.9.7
-  origversion: 0.9.7-1.fc39
-  status: outdated
-  summary: Debug information for package joshuto
-  licenses:
-    - LGPL-3.0
-  categories:
-    - Development/Debug
 - repo: terra_40
   srcname: rust-joshuto
   binname: joshuto
@@ -377,18 +329,6 @@
     - LGPL-3.0
   categories:
     - Unspecified
-- repo: terra_41
-  srcname: rust-joshuto
-  binname: joshuto-debuginfo
-  visiblename: joshuto-debuginfo
-  version: 0.9.9
-  origversion: 0.9.9-1.fc41
-  status: newest
-  summary: Debug information for package joshuto
-  licenses:
-    - LGPL-3.0
-  categories:
-    - Development/Debug
 - repo: terra_41
   srcname: rust-joshuto
   binname: joshuto-debuginfo
