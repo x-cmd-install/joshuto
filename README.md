@@ -47,12 +47,21 @@ Total: **16,258** lines of code across **211** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-12 | 0 | 0 | 1 | 0 | 2 | 8 |
-| 90d | 2026-09-12 | 0 | 0 | 1 | 0 | 2 | 13 |
-| last180d | 2026-06-14 | 0 | 3 | 1 | 0 | 3 | 26 |
-| 360d | 2025-12-16 | 0 | 9 | 1 | 2 | 5 | 34 |
-| last720d | 2024-12-21 | 1 | 15 | 1 | 6 | 12 | 60 |
+| 30d | 2026-11-12 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-10-13 | 0 | 0 | 1 | 0 | 2 | 8 |
+| 90d | 2026-09-13 | 0 | 0 | 1 | 0 | 2 | 13 |
+| last180d | 2026-06-15 | 0 | 3 | 1 | 0 | 3 | 26 |
+| 360d | 2025-12-17 | 0 | 9 | 1 | 2 | 5 | 34 |
+| last720d | 2024-12-22 | 1 | 15 | 1 | 6 | 12 | 60 |
+
+## Distribution status
+
+Reported by **36** distros on [repology.org](https://repology.org/project/joshuto). **27** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Homebrew | `0.9.9` | ✅ latest |
+| Nix unstable | `0.9.9-unstable-2026-10-26` | ignored |
 
 ## Improve this data
 
@@ -63,4 +72,4 @@ Install metadata for joshuto lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T17:08:07Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T16:25:07Z._
