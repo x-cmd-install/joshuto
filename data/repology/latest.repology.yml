@@ -62,7 +62,7 @@
   binname: joshuto
   visiblename: sysutils/joshuto
   version: 0.9.8
-  origversion: 0.9.8_22
+  origversion: 0.9.8_23
   status: outdated
   summary: Ranger-like terminal file manager
   maintainers:
