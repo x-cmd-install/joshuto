@@ -437,3 +437,40 @@
     - LGPL-3.0
   categories:
     - Development/Debug
+- repo: vaur
+  srcname: joshuto
+  binname: joshuto
+  visiblename: joshuto
+  version: 0.9.9
+  origversion: 0.9.9-1
+  status: newest
+  summary: ranger-like terminal file manager written in Rust
+  maintainers:
+    - g3tchoo@aur
+    - hurricanepootis@aur
+  licenses:
+    - LGPL-3.0-only
+- repo: vaur
+  srcname: joshuto-bin
+  binname: joshuto-bin
+  visiblename: joshuto-bin
+  version: 0.9.9
+  origversion: 0.9.9-1
+  status: newest
+  summary: ranger-like terminal file manager written in Rust
+  maintainers:
+    - gobidev@aur
+  licenses:
+    - LGPL3
+- repo: vaur
+  srcname: joshuto-git
+  binname: joshuto-git
+  visiblename: joshuto-git
+  version: 0.9.9.r13.gea9950b
+  origversion: 0.9.9.r13.gea9950b-2
+  status: rolling
+  summary: ranger-like terminal file manager written in Rust
+  maintainers:
+    - xiota@aur
+  licenses:
+    - LGPL-3.0-only
